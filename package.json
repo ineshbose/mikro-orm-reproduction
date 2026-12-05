@@ -12,13 +12,15 @@
   "license": "MIT",
   "dependencies": {
     "@mikro-orm/core": "next",
-    "@mikro-orm/decorators": "next",
-    "@mikro-orm/sqlite": "next",
-    "reflect-metadata": "^0.2.2"
+    "@mikro-orm/migrations": "next",
+    "@mikro-orm/sql": "next",
+    "kysely": "^0.29.0",
+    "kysely-d1": "^0.4.0"
   },
   "devDependencies": {
     "@types/node": "^25.5.0",
     "typescript": "^5.8.0",
-    "vitest": "^4.1.0"
+    "vitest": "^4.1.0",
+    "miniflare": "^4.0.0"
   }
 }
